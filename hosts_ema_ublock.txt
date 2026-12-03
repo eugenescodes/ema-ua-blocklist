@@ -1,10 +1,10 @@
 ! Title: ema.com.ua Blacklist for Adblockers (uBlock Origin, AdGuard, etc.)
 ! Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 ! License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
-! Last modified: 2026-12-02 09:37:30 UTC
+! Last modified: 2026-12-03 13:59:24 UTC
 ! Expires: 1 day (update frequency recommendation)
 ! Sources: https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
-! Number of entries: 1997
+! Number of entries: 1998
 !
 ||0nkassashop.shop^
 ||0nlinepaidlife.shop^
@@ -971,6 +971,7 @@
 ||omegapro.world^
 ||ominir.gq^
 ||omp-gos.top^
+||one-x.com.ua^
 ||oneaccs.store^
 ||onfey.ru^
 ||onlin24-ukrsibbanck.uks6.site^
