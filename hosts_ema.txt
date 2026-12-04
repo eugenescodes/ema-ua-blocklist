@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-04 09:20:13 UTC
+# Last modified: 2026-12-04 19:58:19 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 1999
+# Number of entries: 2000
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -694,6 +694,7 @@
 0.0.0.0 link-traidcompany.com
 0.0.0.0 linkin.bio
 0.0.0.0 linktr.ee
+0.0.0.0 lite-store.com.ua
 0.0.0.0 litebox-ukr.com
 0.0.0.0 lkonlinepersonal.za.com
 0.0.0.0 loanalfa.tech
