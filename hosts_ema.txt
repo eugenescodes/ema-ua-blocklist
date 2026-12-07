@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-07 04:50:43 UTC
+# Last modified: 2026-12-07 17:41:35 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2000
+# Number of entries: 2002
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -1099,6 +1099,7 @@
 0.0.0.0 partmone.space
 0.0.0.0 partmune.info
 0.0.0.0 parts-m.com.ua
+0.0.0.0 pasifa-shop.com.ua
 0.0.0.0 pasifa.click
 0.0.0.0 patioplayset.com
 0.0.0.0 pau-platon.com
@@ -1389,6 +1390,7 @@
 0.0.0.0 pupulka.top
 0.0.0.0 pyaformob.info
 0.0.0.0 qab6u.shop
+0.0.0.0 qigain.com
 0.0.0.0 qs-dopomoga.me
 0.0.0.0 quanta.com.ua
 0.0.0.0 quick-collecktion.ru

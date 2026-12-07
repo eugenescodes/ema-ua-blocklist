@@ -1,10 +1,10 @@
 ! Title: ema.com.ua Blacklist for Adblockers (uBlock Origin, AdGuard, etc.)
 ! Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 ! License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
-! Last modified: 2026-12-07 04:50:43 UTC
+! Last modified: 2026-12-07 17:41:35 UTC
 ! Expires: 1 day (update frequency recommendation)
 ! Sources: https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
-! Number of entries: 2000
+! Number of entries: 2002
 !
 ||0nkassashop.shop^
 ||0nlinepaidlife.shop^
@@ -1094,6 +1094,7 @@
 ||partmone.space^
 ||partmune.info^
 ||parts-m.com.ua^
+||pasifa-shop.com.ua^
 ||pasifa.click^
 ||patioplayset.com^
 ||pau-platon.com^
@@ -1384,6 +1385,7 @@
 ||pupulka.top^
 ||pyaformob.info^
 ||qab6u.shop^
+||qigain.com^
 ||qs-dopomoga.me^
 ||quanta.com.ua^
 ||quick-collecktion.ru^
