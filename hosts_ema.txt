@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-09 19:32:14 UTC
+# Last modified: 2026-12-10 11:45:32 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2003
+# Number of entries: 2004
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -348,6 +348,7 @@
 0.0.0.0 dopomoga-2024-ua.legiticstartup.com
 0.0.0.0 dopomoga-epay.site
 0.0.0.0 dopomoga-gov.com
+0.0.0.0 dopomoga-provekua26.b-cdn.net
 0.0.0.0 dopomoga-social1.com
 0.0.0.0 dopomoga.newsukrgl.online
 0.0.0.0 doppolch.site
