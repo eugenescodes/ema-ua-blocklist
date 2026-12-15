@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-14 23:41:25 UTC
+# Last modified: 2026-12-15 17:14:43 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2005
+# Number of entries: 2006
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -1034,6 +1034,7 @@
 0.0.0.0 orbita-ukr.com
 0.0.0.0 orderproxe-olkpostua.pages.dev
 0.0.0.0 originalsalle.online
+0.0.0.0 ornexa.com.ua
 0.0.0.0 oschad.3dss-pays.info
 0.0.0.0 oschad.cake-payment.me
 0.0.0.0 oschad.doromogaresort.online
