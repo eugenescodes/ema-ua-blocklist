@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-18 02:54:50 UTC
+# Last modified: 2026-12-18 11:41:33 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2006
+# Number of entries: 2007
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -756,6 +756,7 @@
 0.0.0.0 mega-surveys.top
 0.0.0.0 megacourses.ru
 0.0.0.0 megapopolnyan.biz.ua
+0.0.0.0 megasvit.shop
 0.0.0.0 melltellvyplata-pomoga.xyz
 0.0.0.0 mesleotelm.ru
 0.0.0.0 microprices.shop
