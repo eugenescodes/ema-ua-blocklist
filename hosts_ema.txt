@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-27 21:37:42 UTC
+# Last modified: 2026-12-28 14:56:57 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2007
+# Number of entries: 2009
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -324,6 +324,7 @@
 0.0.0.0 delivvery-uaa.shop
 0.0.0.0 delliveryy.olxtne.workers.dev
 0.0.0.0 denghellpingua.up.railway.app
+0.0.0.0 derbi.com.ua
 0.0.0.0 designp.org
 0.0.0.0 detskiykvartal.uk
 0.0.0.0 deye-power.space
@@ -734,6 +735,7 @@
 0.0.0.0 mac-soft.com.ua
 0.0.0.0 macfly-store.com.ua
 0.0.0.0 macombrotary.com
+0.0.0.0 maestro-shop.com.ua
 0.0.0.0 magicbem.com
 0.0.0.0 mailse.top
 0.0.0.0 main-wallet.com
