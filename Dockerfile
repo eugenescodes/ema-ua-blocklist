@@ -23,7 +23,7 @@ RUN cargo build --release --locked
 RUN strip target/release/ema-ua-blocklist
 
 # ---------- Runtime stage ----------
-FROM debian:stable-slim@sha256:a64d9dbf633e2a2503afac76be521dc25d9b5765150b30d31a3914d4ae969cab
+FROM debian:stable-slim@sha256:09afc6087a444deec19abd798c3329eb75ced50e45e37455e4fe638ef4bc84db
 
 # Reuse the pinned builder image's CA bundle instead of installing packages
 # from a mutable Debian repository during the runtime image build.
