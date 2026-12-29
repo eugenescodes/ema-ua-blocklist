@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-29 01:19:33 UTC
+# Last modified: 2026-12-29 14:05:22 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2009
+# Number of entries: 2010
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -1570,6 +1570,7 @@
 0.0.0.0 stimeler.ga
 0.0.0.0 stop-sopa.appspot.com
 0.0.0.0 store-appleua.com
+0.0.0.0 store-hab.com.ua
 0.0.0.0 store-ua-goodstore.wixsite.com
 0.0.0.0 store-yooourapple.shop
 0.0.0.0 storeeu.site
