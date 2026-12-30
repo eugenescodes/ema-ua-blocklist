@@ -2,13 +2,13 @@
 # Homepage: https://github.com/eugenescodes/ema-ua-blocklist
 # License: https://github.com/eugenescodes/ema-ua-blocklist/blob/main/LICENSE
 #
-# Last modified: 2026-12-30 03:53:52 UTC
+# Last modified: 2026-12-30 13:16:33 UTC
 #
 # Sources:
 # - https://www.ema.com.ua/wp-json/api/blacklist-query (ema.com.ua Blacklist API)
 #
 # Format: 0.0.0.0 domain.tld
-# Number of entries: 2010
+# Number of entries: 2011
 #
 # Source:
 0.0.0.0 0nkassashop.shop
@@ -1373,6 +1373,7 @@
 0.0.0.0 prom.ua.snasty.shop
 0.0.0.0 promo-list.com
 0.0.0.0 prostosite.com.ua
+0.0.0.0 puls-moto.com
 0.0.0.0 puls-moto.com.ua
 0.0.0.0 pumb-24.su
 0.0.0.0 pumb-monitoring.info
